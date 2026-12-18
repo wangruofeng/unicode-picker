@@ -2,7 +2,7 @@
 
 > 搜索、复制 Unicode 核心符号，并查看码点、UTF-8、HTML、CSS 与 JavaScript 编码。
 
-🌐 **在线演示**：<https://blog.wangruofeng007.com/unicode-picker/>
+🌐 **在线演示**：<https://wangruofeng.github.io/unicode-picker/>
 
 基于 Unicode 17.0.0 的纯前端符号选择器：Astro 静态站点 + 原生 TypeScript，无后端、无运行时框架。
 
@@ -54,11 +54,11 @@ npm run data:build      # 以上四步的完整流水线
 
 ## 部署
 
-本项目部署在 GitHub Pages，绑定自定义域名 `blog.wangruofeng007.com`（旧 `wangruofeng.github.io` 地址会 301 跳转）。
+本项目部署在 GitHub Pages，使用默认域名 `wangruofeng.github.io`。
 
 - 推送到 `main` 分支即触发 `.github/workflows/deploy.yml`，自动构建并部署。
 - 仓库 Settings → Pages → Source 设为 **GitHub Actions**。
-- 站点地址为 <https://blog.wangruofeng007.com/unicode-picker/>。
+- 站点地址为 <https://wangruofeng.github.io/unicode-picker/>。
 
 ## License
 

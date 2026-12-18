@@ -83,7 +83,7 @@ for (const [block, data] of detailByBlock) await writeJson(`details/${block}.jso
 
 // Must match `site` + `base` in astro.config.mjs. Overridable via env so CI
 // can point the sitemap at a preview/staging origin without code changes.
-const SITE_ORIGIN = process.env.SITE_ORIGIN ?? 'https://blog.wangruofeng007.com/unicode-picker';
+const SITE_ORIGIN = process.env.SITE_ORIGIN ?? 'https://wangruofeng.github.io/unicode-picker';
 const lastmod = generatedAt.split('T')[0];
 const sitemapEntries = [
   `${SITE_ORIGIN}/`,
